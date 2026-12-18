@@ -1,0 +1,139 @@
+@font-face {font-family: 'PIXY';  src: url('NEW/PIXY.ttf');}
+@font-face {font-family: 'Antarctic';  src: url('NEW/Antarctic.otf');}
+@font-face {font-family: 'Bella Script';  src: url('NEW/Bella Script CYR.otf');}
+@font-face {font-family: 'Bertha';  src: url('NEW/Bertha.otf');}
+@font-face {font-family: 'Catallina';  src: url('NEW/Catallina-1.2.otf');}
+@font-face {font-family: 'Comic CAT';  src: url('NEW/Comic_CAT.otf');}
+@font-face {font-family: 'creepster';  src: url('NEW/creepster.otf');}
+@font-face {font-family: 'Fractured Dirty';  src: url('NEW/Fractured-Dirty.otf');}
+@font-face {font-family: 'Germera';  src: url('NEW/Germera.otf');}
+@font-face {font-family: 'KDWilliam';  src: url('NEW/KDWilliam-Regular.otf');}
+@font-face {font-family: 'Lobster';  src: url('NEW/Lobster-Regular.ttf');}
+@font-face {font-family: 'mr PotraLightG';  src: url('NEW/mr_PotraLightG.ttf');}
+@font-face {font-family: 'OpenGost A';  src: url('NEW/OpenGostTypeA-Regular.ttf');}
+@font-face {font-family: 'OpenGost B';  src: url('NEW/OpenGostTypeB-Regular.ttf');}
+@font-face {font-family: 'Pink Poppy';  src: url('NEW/Pink Poppy.ttf');}
+@font-face {font-family: 'Porky sd';  src: url('NEW/Porky_sd Bold.ttf');}
+@font-face {font-family: 'Sjz';  src: url('NEW/Sjz.otf');}
+@font-face {font-family: 'Skinny bastard';  src: url('NEW/Skinny bastard Regular.ttf');}
+@font-face {font-family: 'Ustroke';  src: url('NEW/Ustroke-Regular.ttf');}
+@font-face {font-family: 'The Wildeast';  src: url('NEW/The Wildeast.otf');}
+
+@font-face {font-family: 'Arial2';  src: url('basic/Arial.ttf');}
+@font-face {font-family: 'Tahoma2';  src: url('basic/Tahoma.ttf');}
+@font-face {font-family: 'Franklin Gothic';  src: url('basic/Franklin Gothic Medium.ttf');}
+@font-face {font-family: 'Georgia';  src: url('basic/Georgia.ttf');}
+@font-face {font-family: 'Impact';  src: url('basic/Impact.ttf');}
+@font-face {font-family: 'Comic Sans MS';  src: url('basic/Comic Sans MS.ttf');}
+@font-face {font-family: 'Times New Roman2';  src: url('basic/Times New Roman.ttf');}
+@font-face {font-family: 'Trebuchet MS';  src: url('basic/Trebuchet MS.ttf');}
+@font-face {font-family: 'Verdana2';  src: url('basic/Verdana.ttf');}
+
+@font-face {font-family: 'Blow';  src: url('featured/Blow.ttf');}
+@font-face {font-family: 'Crom';  src: url('featured/Crom.ttf');}
+@font-face {font-family: 'Good Times';  src: url('featured/Good Times Rg.ttf');}
+@font-face {font-family: 'GoodDog Plain';  src: url('featured/GoodDog Plain.ttf');}
+@font-face {font-family: 'Gyparody';  src: url('featured/Gyparody Rg.ttf');}
+@font-face {font-family: 'James Almacen';  src: url('featured/James Almacen.ttf');}
+@font-face {font-family: 'Pecita';  src: url('featured/Pecita.otf');}
+@font-face {font-family: 'Pricedown';  src: url('featured/Pricedown Bl.ttf');}
+@font-face {font-family: 'Qarmic sans';  src: url('featured/Qarmic sans.ttf');}
+@font-face {font-family: 'Quarterly Thin BRK';  src: url('featured/Quarterly Thin BRK.ttf');}
+@font-face {font-family: 'Uni Sans';  src: url('featured/Uni Sans Thin CAPS.otf');}
+
+@font-face {font-family: 'Alex Brush';  src: url('romantic/Alex Brush.ttf');}
+@font-face {font-family: 'jandles';  src: url('romantic/jandles.ttf');}
+@font-face {font-family: 'League Script';  src: url('romantic/League Script.ttf');}
+@font-face {font-family: 'Magnolia Script';  src: url('romantic/Magnolia Script.otf');}
+@font-face {font-family: 'Melanie';  src: url('romantic/Melanie.ttf');}
+@font-face {font-family: 'Miss Fajardose';  src: url('romantic/Miss Fajardose.ttf');}
+@font-face {font-family: 'Pinyon Script';  src: url('romantic/Pinyon Script.ttf');}
+@font-face {font-family: 'Precious';  src: url('romantic/Precious.ttf');}
+
+@font-face {font-family: 'eighty percent caps';  src: url('funky/eighty percent caps.ttf');}
+@font-face {font-family: 'Gorditas';  src: url('funky/Gorditas.ttf');}
+@font-face {font-family: 'komika krak';  src: url('funky/komika krak.ttf');}
+@font-face {font-family: 'Kavoon';  src: url('funky/Kavoon.ttf');}
+@font-face {font-family: 'La Negrita';  src: url('funky/La Negrita.ttf');}
+@font-face {font-family: 'komika tread';  src: url('funky/komika tread.ttf');}
+@font-face {font-family: 'RhubarbPie';  src: url('funky/RHUBARBP.ttf');}
+@font-face {font-family: 'Slugfest NF';  src: url('funky/Slugfest NF.ttf');}
+@font-face {font-family: 'vectroid';  src: url('funky/vectroid.ttf');}
+@font-face {font-family: 'VTC StressedHand';  src: url('funky/VTC StressedHand.ttf');}
+@font-face {font-family: 'ZHANG QA';  src: url('funky/ZHANG QA.ttf');}
+
+@font-face {font-family: 'Certto Headline';  src: url('grunge/Certto Headline.otf');}
+@font-face {font-family: 'Fibyngerowa';  src: url('grunge/Fibyngerowa.otf');}
+@font-face {font-family: 'hassle (BRK)';  src: url('grunge/hassle (BRK).ttf');}
+@font-face {font-family: 'HVD Peace';  src: url('grunge/HVD Peace.ttf');}
+@font-face {font-family: 'lexographer';  src: url('grunge/lexographer.ttf');}
+@font-face {font-family: 'MadLines';  src: url('grunge/MadLines.ttf');}
+@font-face {font-family: 'Punk Kid';  src: url('grunge/Punk Kid.ttf');}
+@font-face {font-family: 'Scratchy';  src: url('grunge/Scratchy.ttf');}
+@font-face {font-family: 'Shoguns Clan';  src: url('grunge/Shoguns Clan.ttf');}
+@font-face {font-family: 'weathered (BRK)';  src: url('grunge/weathered (BRK).ttf');}
+
+@font-face {font-family: 'Bellhop NF';  src: url('retro/Bellhop NF.ttf');}
+@font-face {font-family: 'Engagement';  src: url('retro/Engagement.ttf');}
+@font-face {font-family: 'fabian';  src: url('retro/fabian.ttf');}
+@font-face {font-family: 'Gist';  src: url('retro/Gist.otf');}
+@font-face {font-family: 'LostWages';  src: url('retro/lostwage.ttf');}
+@font-face {font-family: 'Metro Retro NF';  src: url('retro/Metro Retro NF.ttf');}
+@font-face {font-family: 'Metropolis NF';  src: url('retro/Metropolis NF.ttf');}
+@font-face {font-family: 'Remarcle';  src: url('retro/Remarcle.ttf');}
+@font-face {font-family: 'Stalemate';  src: url('retro/Stalemate.ttf');}
+@font-face {font-family: 'Streetwear';  src: url('retro/Streetwear.otf');}
+@font-face {font-family: 'Warnes';  src: url('retro/Warnes.ttf');}
+
+@font-face {font-family: 'degrassi';  src: url('graffiti/degrassi.ttf');}
+@font-face {font-family: 'edo sz';  src: url('graffiti/edo sz.ttf');}
+@font-face {font-family: 'Gasrux';  src: url('graffiti/Gasrux.ttf');}
+@font-face {font-family: 'graffiti treat';  src: url('graffiti/graffiti treat.ttf');}
+@font-face {font-family: '3 prong tree';  src: url('graffiti/3 prong tree.ttf');}
+@font-face {font-family: 'House Paint Slab Regular Demo';  src: url('graffiti/House Paint Slab Regular Demo.ttf');}
+@font-face {font-family: 'Inlines';  src: url('graffiti/Inlines.ttf');}
+@font-face {font-family: 'Planet Benson Two';  src: url('graffiti/Planet Benson Two.ttf');}
+
+@font-face {font-family: 'Cantika Cute Handwriting';  src: url('handwritten/Cantika Cute Handwriting.otf');}
+@font-face {font-family: 'Douglas Adams Hand';  src: url('handwritten/Douglas Adams Hand.ttf');}
+@font-face {font-family: 'farewell';  src: url('handwritten/farewell.ttf');}
+@font-face {font-family: 'Handlee';  src: url('handwritten/Handlee.ttf');}
+@font-face {font-family: 'Just Another Hand';  src: url('handwritten/Just Another Hand.ttf');}
+@font-face {font-family: 'roddy';  src: url('handwritten/roddy.ttf');}
+@font-face {font-family: "Tom's Handwriting";  src: url("handwritten/Tom's Handwriting.ttf");}
+@font-face {font-family: 'Two Turtle Doves';  src: url('handwritten/Two Turtle Doves.ttf');}
+@font-face {font-family: 'Victor Handwriting';  src: url('handwritten/Victor Handwriting.ttf');}
+
+@font-face {font-family: 'BPdots';  src: url('dotted/BPdots.otf');}
+@font-face {font-family: 'budmo jiggler';  src: url('dotted/budmo jiggler.ttf');}
+@font-face {font-family: 'Codystar';  src: url('dotted/Codystar.ttf');}
+@font-face {font-family: 'Dot Short of a Matrix';  src: url('dotted/Dot Short of a Matrix.ttf');}
+@font-face {font-family: 'Dotrice';  src: url('dotted/Dotrice.otf');}
+@font-face {font-family: 'Double Strike';  src: url('dotted/Double Strike.ttf');}
+@font-face {font-family: 'prog.bot';  src: url('dotted/prog.bot.ttf');}
+@font-face {font-family: 'PIXY';  src: url('dotted/PIXY.ttf');}
+
+@font-face {font-family: 'Bastarda';  src: url('gothic/Bastarda.ttf');}
+@font-face {font-family: 'Bradley Gratis';  src: url('gothic/Bradley Gratis.ttf');}
+@font-face {font-family: 'CAT Altgotisch';  src: url('gothic/CAT Altgotisch.ttf');}
+@font-face {font-family: 'Cryptik';  src: url('gothic/Cryptik.ttf');}
+@font-face {font-family: 'Gotisch Weiss UNZ1A';  src: url('gothic/Gotisch Weiss UNZ1A.ttf');}
+@font-face {font-family: 'Gotische Missalschrift';  src: url('gothic/Gotische Missalschrift.ttf');}
+@font-face {font-family: 'Holitter Gothic';  src: url('gothic/Holitter Gothic.ttf');}
+@font-face {font-family: 'Rotunda Pommerania';  src: url('gothic/Rotunda Pommerania.ttf');}
+
+@font-face {font-family: 'biting my nails';  src: url('techno/biting my nails.ttf');}
+@font-face {font-family: 'capacitor';  src: url('techno/capacitor.ttf');}
+@font-face {font-family: 'grapple brk';  src: url('techno/grapple brk.ttf');}
+@font-face {font-family: 'Particulator Regular';  src: url('techno/particulator.ttf');}
+@font-face {font-family: 'techno overload (BRK)';  src: url('techno/techno overload (BRK).ttf');}
+@font-face {font-family: 'tegma';  src: url('techno/tegma.ttf');}
+@font-face {font-family: 'Triggering Fanfares Regular';  src: url('techno/triggering_fanfares.ttf');}
+
+@font-face {font-family: 'FUTUREX';  src: url('futuristic/FUTUREX.ttf');}
+@font-face {font-family: 'Goca logotype beta';  src: url('futuristic/Goca logotype beta.ttf');}
+@font-face {font-family: 'Moondog fifteen';  src: url('futuristic/Moondog fifteen.ttf');}
+@font-face {font-family: 'NovaMono';  src: url('futuristic/NovaMono.ttf');}
+@font-face {font-family: 'quandary (BRK)';  src: url('futuristic/quandary (BRK).ttf');}
+@font-face {font-family: 'quarantine BRK';  src: url('futuristic/quarantine BRK.ttf');}
+@font-face {font-family: 'rambling BRK';  src: url('futuristic/rambling BRK.ttf');}
